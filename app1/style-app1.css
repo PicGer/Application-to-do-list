@@ -1,0 +1,111 @@
+/* Applique ce réglage à tous les éléments. */
+* {
+    box-sizing: border-box;                             /* Inclut les bordures dans la largeur des éléments. */
+}
+
+/* Style général de la page. */
+body {
+    font-family: Arial, sans-serif;                     /* Choisit la police de caractères. */
+    margin: 0 auto;                                     /* Centre le contenu horizontalement. */
+    padding: 0 12px;                                    /* Garde un espace sur les côtés. */
+    max-width: 500px;                                   /* Limite la largeur du contenu. */
+    background-color: #f4f4f4;                        /* Donne un fond gris clair à la page. */
+    color: #222222;                                   /* Définit une couleur sombre pour le texte. */
+}
+
+/* Style de l'en-tête. */
+header {
+    background-color: #333333;                        /* Donne un fond gris foncé. */
+    color: #ffffff;                                   /* Rend le texte blanc. */
+    padding: 15px;                                      /* Ajoute de l'espace dans l'en-tête. */
+}
+
+/* Style du titre situé dans l'en-tête. */
+header h1 {
+    margin: 0;                                          /* Retire la marge extérieure du titre. */
+    font-size: 36px;                                    /* Définit la taille du titre. */
+    text-align: center;                                 /* Centre le titre. */
+}
+
+/* Style du formulaire. */
+.task-form {
+    margin-top: 20px;                                   /* Ajoute de l'espace au-dessus du formulaire. */
+}
+
+/* Texte placé au-dessus du champ de saisie. */
+.task-form > label {
+    display: block;                                     /* Place le label sur sa propre ligne. */
+    margin-bottom: 8px;                                 /* Ajoute de l'espace sous le label. */
+    font-weight: bold;                                  /* Met le texte en gras. */
+}
+
+/* Ligne contenant le champ et le bouton. */
+.form-ligne {
+    display: flex;                                      /* Place le champ et le bouton côte à côte. */
+    gap: 10px;                                          /* Ajoute un espace entre les deux. */
+}
+
+/* Champ de saisie du formulaire. */
+.task-form input[type="text"] {
+    flex-grow: 1;                                       /* Permet au champ de prendre la place disponible. */
+    min-width: 0;                                       /* Permet au champ de rétrécir sur petit écran. */
+    padding: 10px;                                      /* Ajoute de l'espace dans le champ. */
+    font-size: 18px;                                    /* Définit la taille du texte. */
+    border-radius: 5px;                                 /* Arrondit les coins du champ. */
+    border: 1px solid #aaaaaa;                        /* Dessine une bordure grise. */
+}
+
+/* Bouton Ajouter. */
+.task-form button {
+    background-color: #333333;                        /* Donne un fond gris foncé. */
+    color: #ffffff;                                   /* Rend le texte blanc. */
+    padding: 10px 20px;                                 /* Ajoute de l'espace dans le bouton. */
+    font-size: 18px;                                    /* Définit la taille du texte. */
+    border-radius: 5px;                                 /* Arrondit les coins du bouton. */
+    border: none;                                       /* Retire la bordure par défaut. */
+    cursor: pointer;                                    /* Affiche une main au survol. */
+}
+
+/* Change la couleur du bouton lorsqu'on passe la souris dessus. */
+.task-form button:hover {
+    background-color: #555555;                        /* Utilise un gris un peu plus clair. */
+}
+
+/* Style de la liste des tâches. */
+#task-list {
+    list-style-type: none;                              /* Retire les puces. */
+    padding: 0;                                         /* Retire l'espace intérieur par défaut. */
+    margin: 20px 0 0;                                   /* Ajoute de l'espace au-dessus de la liste. */
+}
+
+/* Style de chaque ligne de tâche. */
+#task-list li {
+    background-color: #ffffff;                        /* Donne un fond blanc à la ligne. */
+    padding: 10px;                                      /* Ajoute de l'espace dans la ligne. */
+    border-bottom: 1px solid #cccccc;                 /* Ajoute une séparation en bas. */
+    margin-bottom: 10px;                                /* Ajoute de l'espace entre les tâches. */
+}
+
+/* Style du label qui contient la case et le texte de la tâche. */
+#task-list li .task-title {
+    display: flex;                                      /* Place la case et le texte côte à côte. */
+    align-items: center;                                /* Aligne la case et le texte verticalement. */
+    gap: 10px;                                          /* Ajoute un espace entre la case et le texte. */
+    cursor: pointer;                                    /* Affiche une main sur la tâche. */
+}
+
+/* Permet aux textes longs de passer à la ligne. */
+.task-text {
+    overflow-wrap: anywhere;                            /* Coupe les mots très longs si nécessaire. */
+}
+
+/* Change le fond d'une tâche terminée. */
+#task-list li.completed {
+    background-color: #fbbcda;                        /* Donne un fond rose à la tâche terminée. */
+}
+
+/* Barre uniquement le texte d'une tâche terminée. */
+#task-list li.completed .task-text {
+    text-decoration: line-through;                      /* Barre le texte. */
+    color: #555555;                                   /* Affiche le texte en gris foncé. */
+}

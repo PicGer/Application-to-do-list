@@ -1,0 +1,157 @@
+
+* {
+    box-sizing: border-box;                         /* Inclut les bordures et les marges intérieures dans la largeur des éléments. */
+}
+
+/* Décoration générale de la page. */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;      /* Choisit une police simple. */
+    padding: 20px 20px;                             /* Ajoute de l'espace autour de l'application. */
+    margin: 20px;                                   /* Met la marge extérieure à 20px */
+    background-color: aliceblue;                  /* Colore le fond en bleu très clair. */
+}
+/* Style de l'application */
+
+.application {
+    max-width: 450px;                               /* Empêche la carte d'être trop large. */
+    margin:0 auto;                                  /* Centre la carte horizontalement. */
+    padding: 24px;                                  /* Ajoute de l'espace à l'intérieur de la carte. */
+    background-color: #ffff;                      /* Donne un fond blanc à la carte. */
+    border-radius: 12px;                            /* Arrondit les coins. */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);    /* Ajoute une ombre. */
+}
+/* Style du titre h1 */
+
+h1 {
+    margin-top: 0;                                   /* Supprime l'espace au-dessus du titre. */
+    color: #b30f0f;                                /* Colore le titre en rouge. */ 
+    text-align: center;                              /* Centre le texte. */
+}
+
+/* Style du nom du champ de saisie. */
+
+label {
+    display: block;                                   /* Place le nom sur la ligne. */
+    margin-bottom: 8px;                               /* Ajoute un espace sous le nom. */
+    font-weight: bold;                                /* Affiche le texte en gras. */
+}
+
+/* Place le champ et le bouton côte à côte. */
+
+.form-ligne {
+    display: flex;                                     /* Place les éléments de cette boîte sur une même ligne. */
+    gap: 8px;                                          /* Creer un espace de 8px entre eux. */
+}
+
+/* Champ de saisie d'une tâche. */
+
+#todo-input {
+    flex: 1;                                            /* Le champ prend la place disponible. */
+    min-width: 0;                                       /* Permet au champ de rétrécir sur petit écran. */
+    padding: 10px;                                      /* Ajoute de l'espace à l'intérieur du champ. */
+    border: 1px solid #051bbd;                        /* Dessine une bordure. */
+    border-radius: 6px;                                 /* Arrondit les coins. */
+    font-size: 16px;                                    /* Définit la taille du texte. */
+}
+
+/* Apparence commune des boutons. */
+
+button {
+    padding: 10px 12px;                                 /* Ajoute de l'espace dans les boutons. */
+    border: none;                                       /* Supprime la bordure par défaut. */
+    border-radius: 6px;                                 /* Arrondit les coins. */
+    font-size: 14px;                                    /* Définit la taille du texte. */
+    cursor: pointer;                                    /* Affiche une main au survol. */
+}
+
+/* Bouton Ajouter. */
+
+#add-task {
+    background-color: #3475be;                         /* Donne un fond bleu. */         
+    color: #ffffff;                                    /* Rend le texte blanc. */ 
+}
+
+/* Couleur du bouton "Ajouter" au passage de la souris. */
+
+#add-task:hover {
+    background-color: #030a85;                          /* Change la couleur en bleu foncé au survol du bouton "Ajouter". */
+}
+
+/* Compteur des tâches restantes. */
+
+#compteur-taches {
+    margin-top: 24px;                                      /* Ajoute de l'espace au-dessus du compteur. */
+    font-weight: bold;                                     /* Met le compteur en gras. */ 
+}
+
+/* Liste des tâches. */
+
+#liste-taches {
+    padding: 0;                                             /* Retire l'espace intérieur par défaut. */
+    list-style: none;                                       /* Retire les puces de la liste. */
+}
+
+/* Chaque ligne de tâche. */
+
+#liste-taches li {
+    display: flex;                                          /* Place le texte et le bouton sur une ligne. */
+    align-items: center;                                    /* Centre erticalement les items. */
+    justify-content: space-between;                         /* Eloigne les items les uns des autres. */
+    gap: 10px;                                              /* Garde un espace entre eux. */
+    padding: 12px 0;                                        /* Ajoute de l'espace au-dessus et en dessous. */
+    border-bottom: 1px solid #e5deeb;                     /* Sépare les lignes. */
+}
+
+/* Bouton contenant le texte de la tâche. */
+
+.texte-tache {
+    flex: 1;                                                /* Le texte peut utiliser la place disponible. */
+    padding: 4px;                                           /* Ajoute un peu d'espace autour du texte. */
+    background: transparent;                                /* Retire la couleur de fond du bouton. */
+    color: inherit;                                         /* Utilise la couleur du texte du parent. */
+    text-align: left;                                       /* Aligne le texte à gauche. */
+    overflow-wrap: anywhere;                                /* Coupe les mots trop longs si nécessaire. */
+}
+
+/* Texte d'une tâche terminée. */
+
+.tache-terminee .texte-tache {
+    color: #777777;                                        /* Colore le texte en gris. */
+    text-decoration: line-through;                           /* Barre le texte. */
+}
+
+/* Texte d'une tâche en retard et non terminée. */
+
+.tache-en-retard .texte-tache {
+    color: #a32b42;                                         /* Colore le texte en rouge. */
+}
+
+/* Bouton Supprimer. */
+
+.bouton-supprimer {
+    background-color: #a32b42;                              /* Donne un fond rouge foncé. */
+    color: #ffffff;                                         /* Rend le texte blanc. */
+}
+
+/* Couleur du bouton Supprimer au survol. */
+
+.bouton-supprimer:hover {
+    background-color: #7f2033;                              /* Chnage la couleur du bouton "Supprimer" au survol. */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

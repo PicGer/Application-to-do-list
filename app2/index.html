@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr"> 
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mes tâches</title>
+
+    <link rel="stylesheet" href="style-app2.css">
+    <script src="app2.js" defer></script>
+</head>
+
+<body>
+    <main class="application">                                                                  <!--Regroupe le contenu de l'application-->
+
+        <h1 id="titre2">Ma liste de tâches</h1>                                                 <!--Titre de l'application-->
+        <form id="todo-form" class="task-form">                                                 <!--Créer le formulaire qui permet d'ajouter une tâche-->
+
+            <label for="todo-input">Nouvelle tâche</label>                                      <!--Associe le texte "Nouvelle tâche" au todo-input-->
+
+            <div class="form-ligne">                                                            <!--Regroupe le champ et le bouton sur une même ligne-->
+                <input type="text" id="todo-input" placeholder="Ajouter une tâche" required>    <!--Créer le champ avec ses propriétés-->
+                <button id="add-task" type="submit">Ajouter</button>                            <!--Créer le bouton avec ses propriétés-->
+            </div>
+
+        </form>
+
+        <p id="compteur-taches" aria-live="polite">0 tâche restante</p>                         <!--Affiche le compteur qui sera modifié par JS-->
+
+        <ul id="liste-taches"></ul>                                                             <!--Créer la liste vide qui sera renseignée par JS-->
+
+    </main>
+
+</body>
+
+</html>
+
